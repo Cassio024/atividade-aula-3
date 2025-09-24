@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exercícios de Canvas Interativos</title>
+    <style>
+        body {
+            font-family: sans-serif;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            /* CORREÇÃO PARA O CORTE: */
+            justify-content: flex-start; /* Alinha o conteúdo ao topo */
+            /* REMOVIDA A LINHA height: 100vh; */
+            
+            margin: 0;
+            padding-top: 20px;   /* Espaçamento no topo */
+            padding-bottom: 20px; /* Espaçamento na base para evitar cortes */
+            background-color: #f0f0f0;
+        }
+        canvas {
+            border: 1px solid black;
+            background-color: #fff;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+        .controles {
+            margin-top: 20px;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            justify-content: center;
+            width: 80%;
+            max-width: 800px;
+        }
+        .grupo-botoes, .grupo-rgb, .grupo-novos {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            padding: 15px;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            background-color: #ffffff;
+            align-items: center;
+        }
+        .grupo-rgb {
+            flex-direction: column;
+            align-items: flex-start;
+        }
+        button {
+            padding: 10px 15px;
+            font-size: 14px;
+            cursor: pointer;
+            border: none;
+            border-radius: 5px;
+            background-color: #007bff;
+            color: white;
+            transition: background-color 0.3s;
+        }
+        button:hover {
+            background-color: #0056b3;
+        }
+        input[type="range"] {
+            width: 150px;
+        }
+    </style>
+</head>
+<body>
+
+    <canvas id="meucanvas" width="400" height="400"></canvas>
+
+
+    <div class="controles">
+        
+        <div class="grupo-botoes">
+            <button id="btnEx1">Exercício 1</button>
+            <button id="btnEx2">Exercício 2</button>
+            <button id="btnEx3">Exercício 3</button>
+            <button id="btnEx4">Exercício 4 (Anim)</button>
+            <button id="btnEx5">Exercício 5 (Recarregar)</button>
+            <button id="btnEx6">Exercício 6</button>
+            <button id="btnLimpar">Limpar Canvas</button>
+        </div>
+
+        <div class="grupo-novos">
+            <h3>Novas Funções</h3>
+            <button id="btnEx7_Contador">Contador de Cliques</button>
+            <button id="btnEx8_Desenho">Desenho Livre</button>
+            <button id="btnEx9_RGB">Retângulo RGB</button>
+        </div>
+
+        <div class="grupo-rgb">
+            <h3>Controle RGB</h3>
+            <label>R: <input type="range" id="rangeR" min="0" max="255" value="0"></label>
+            <label>G: <input type="range" id="rangeG" min="0" max="255" value="0"></label>
+            <label>B: <input type="range" id="rangeB" min="0" max="255" value="0"></label>
+        </div>
+        
+    </div>
+
+    <script src="desenho.js"></script>
+    <script src="exercicio1.js"></script>
+    <script src="exercicio2.js"></script>
+    <script src="exercicio3.js"></script>
+    <script src="exercicio4.js"></script>
+    <script src="exercicio5.js"></script>
+    <script src="exercicio6.js"></script>
+    <script src="interacoes.js"></script> 
+    <script src="main.js"></script>
+
+</body>
+</html>
